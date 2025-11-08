@@ -1,0 +1,5 @@
+{
+  "name": "AI Photo Studio",
+  "description": "Upload a photo, provide a prompt, and let AI generate a new version of your image. A simple and clean interface for creative photo editing.",
+  "requestFramePermissions": []
+}

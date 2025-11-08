@@ -1,11 +1,8 @@
-<div align="center">
+# AI Photo Studio
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Это AI Photo Studio. Он использует Nano Banana для редактирования фото.
 
-  <h1>Built with AI Studio</h2>
+## Главные компоненты:
 
-  <p>The fastest path from prompt to production with Gemini.</p>
-
-  <a href="https://aistudio.google.com/apps">Start building</a>
-
-</div>
+-   **`App.tsx`** (для загрузки)
+-   **`components/FilterBar.jsx`** (для готовых фильтров)
